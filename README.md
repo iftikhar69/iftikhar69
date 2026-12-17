@@ -171,7 +171,7 @@ React + Node.js + MongoDB application with complete authentication system and De
 <a href="mailto:iftikharali081144@gmail.com">
 <img src="https://img.shields.io/badge/📧_Email-iftikharali081144@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-<a href="https://linkedin.com/in/iftikhar-ali">
+<a href="www.linkedin.com/in/iftikhar-aly">
 <img src="https://img.shields.io/badge/💼_LinkedIn-Iftikhar_Ali-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="https://github.com/iftikhar69">
